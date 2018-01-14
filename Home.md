@@ -69,10 +69,10 @@ The user interaction part could look like the content as seen below by starting 
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-bind-and-curry-/blob/master/wiki_images/Figure1.gif)
 
-* 🅱️ utton "RANDOM(Good Luck!)" generates for every input an own youtube video ID
+* 🅱️ utton "_RANDOM(Good Luck!)_" generates for every input an own youtube video ID
 
 * The youtube IDs could be given manually if wanted
 
-* 🅱️ utton "GO" uses the youtube ID to show the found results by the system
+* 🅱️ utton "_GO_" uses the youtube ID to show the found results by the system
 
 To use the project just download the files and execute "index.html". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
