@@ -41,5 +41,33 @@ var c = b(2);
 //Outputs "4"
 console.log(c);
 ``` 
+Thisshould work because of [closures fact two](https://github.com/Incrementis/Javascript-closures-fact-two-/wiki). That means here that the paramter of _**A**_ is known to _**B**_ and _**C**_ and the parameter of _**B**_ is known to _**C**_.
+
+Currying could also be useful when some of the parameters of a function are already known and due this they are defined beforehand. If so then it seems using Javascript`s _**bind**_ method for this is recommended. Here follows an example:
+```javascript
+function Album(genre, title)
+{
+    return genre + ": " + title;
+}
+
+var List = ["Title 1", "Title 2", "Title 3"];
+
+//Receiver is "null", because in this example 
+//there is no need to bind the function to any object
+var musicList = List.map(Album.bind(null, "Music"));
+
+/*
+    Outputs:
+    ["Music: Title1", "Music: Title2", "Music: Title3"]
+*/
+console.log(musicList);
+```
+The parameter _**genre**_ in _**Album**_ could be useful when there is more than one list with titles. Every list would be its own genre in that case (e.g. Video, Article, Book).
+
+## Content
+The user interaction part could look like the content as seen below by starting "index.html" in a web browser and interacting with its features.
+
+
+
 
 STILL IN WORK!
