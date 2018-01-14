@@ -65,9 +65,14 @@ console.log(musicList);
 The parameter _**genre**_ in _**Album**_ could be useful when there is more than one list with titles. Every list would be its own genre in that case (e.g. Video, Article, Book).
 
 ## Content
-The user interaction part could look like the content as seen below by starting "index.html" in a web browser and interacting with its features.
+The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
 
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-bind-and-curry-/blob/master/wiki_images/Figure1.gif)
 
+* 🅱️ utton "RANDOM(Good Luck!)" generates for every input an own youtube video ID
 
+* The youtube IDs could be given manually if wanted
 
-STILL IN WORK!
+* 🅱️ utton "GO" uses the youtube ID to show the found results by the system
+
+To use the project just download the files and execute "index.html". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
