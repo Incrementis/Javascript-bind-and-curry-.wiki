@@ -75,4 +75,4 @@ The user interaction part could look like the content as seen below by starting 
 
 * 🅱️ utton "_GO_" uses the youtube ID to show the found results by the system
 
-To use the project just download the files and execute "index.html". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
+To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
