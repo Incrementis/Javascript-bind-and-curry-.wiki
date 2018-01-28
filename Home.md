@@ -43,7 +43,7 @@ console.log(c);
 ``` 
 This should work because of [closures fact two](https://github.com/Incrementis/Javascript-closures-fact-two-/wiki). That means here that the paramter of _**A**_ is known to _**B**_ and _**C**_ and the parameter of _**B**_ is known to _**C**_.
 
-Currying could also be useful when some of the parameters of a function are already known and due this they are defined beforehand. If so then it seems using Javascript`s [_**bind**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind) method for this is recommended. Here follows an example:
+Currying could also be useful when some of the parameters of a function are already known and due this they are defined beforehand. If so then it seems using Javascript`s [_**bind**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind) method is recommended. Here follows an example:
 ```javascript
 function Album(genre, title)
 {
