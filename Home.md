@@ -62,7 +62,7 @@ var musicList = List.map(Album.bind(null, "Music"));
 */
 console.log(musicList);
 ```
-The parameter _**genre**_ in _**Album**_ could be useful when there is more than one list with titles. Every list would be its own genre in that case (e.g. Video, Article, Book).
+The parameter _**genre**_ in _**Album**_ could be useful when there is more than one list with titles. Every list could be its own genre in that case (e.g. Video, Article, Book).
 
 ## Content
 The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
